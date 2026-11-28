@@ -38,7 +38,7 @@
           I'm a Senior Applied ML Researcher on the Video Apps team at <b>Apple</b>, which I joined in November 2026.
         </p>
         <p class="bio">
-          My research focuses on how multimodal large language models perceive, align, and reason about visual content, with a recent emphasis on temporal and cross-video reasoning.
+          My research focuses on how multimodal large language models perceive, align, and reason about visual content, with a recent emphasis on temporal and cross-video reasoning in video understanding and generation.
         </p>
         <p class="bio">
           I defended my Ph.D. in Electrical and Computer Engineering at <b>New York University</b> in November 2026. I was advised by <a href="https://engineering.nyu.edu/faculty/siddharth-garg">Siddharth Garg</a> and <a href="https://engineering.nyu.edu/faculty/farshad-khorrami">Farshad Khorrami</a> in the <a href="https://wp.nyu.edu/ensure_group/">EnSuRe Research Group</a>.
@@ -63,17 +63,16 @@
 
     <section id="news">
       <h2>News</h2>
+      <div class="news-scroll" tabindex="0" role="region" aria-label="News, scrollable">
       <ul class="news-list">
-        <li><span class="date">Nov 2026</span><span class="news-text">Joined Apple as a Senior Applied ML Researcher on the Video Apps team.</span></li>
+        <!-- TODO: set the month CrossSwitch goes on arXiv and link it -->
+        <li><span class="date">Nov 2026</span><span class="news-text">Released CrossSwitch on arXiv, a controlled testbed for studying cross-video reasoning in video generation.</span></li>
         <li><span class="date">Nov 2026</span><span class="news-text">Successfully defended my Ph.D. thesis at NYU with a grade of A.</span></li>
+        <li><span class="date">Nov 2026</span><span class="news-text">Joined Apple as a Senior Applied ML Researcher on the Video Apps team.</span></li>
         <li><span class="date">Oct 2026</span><span class="news-text">Released a <a href="https://arxiv.org/abs/2609.37918">follow-up to SYNCR</a> on learning cross-video reasoning from simulation.</span></li>
         <!-- TODO: add workshop name/link -->
         <li><span class="date">Sep 2026</span><span class="news-text"><a href="https://arxiv.org/abs/2605.08412">SYNCR</a> accepted to a NeurIPS 2026 Workshop as an Oral.</span></li>
-        <li><span class="date">Aug 2026</span><span class="news-text">Wrapped up my internship at Apple on video temporal grounding.</span></li>
-      </ul>
-      <details class="news-more">
-        <summary><span class="when-closed">Show older news</span><span class="when-open">Hide older news</span></summary>
-        <ul class="news-list">
+          <li><span class="date">Aug 2026</span><span class="news-text">Wrapped up my internship at Apple on video temporal grounding.</span></li>
           <li><span class="date">Jun 2026</span><span class="news-text">Presented <a href="https://arxiv.org/abs/2506.00318">Chain-of-Frames</a> at CVPR 2026.</span></li>
           <li><span class="date">May 2026</span><span class="news-text">Joined Apple as an Applied Research Scientist Intern.</span></li>
           <li><span class="date">May 2026</span><span class="news-text">SYNCR released on arXiv, a controlled synthetic benchmark for cross-video reasoning.</span></li>
@@ -88,13 +87,24 @@
           <li><span class="date">Jan 2024</span><span class="news-text">LipSim accepted to ICLR 2024.</span></li>
           <li><span class="date">Jun 2023</span><span class="news-text">R-LPIPS accepted to an ICML 2023 Workshop.</span></li>
           <li><span class="date">Jan 2023</span><span class="news-text">Started my Ph.D. at NYU.</span></li>
-        </ul>
-      </details>
+      </ul>
+      </div>
     </section>
 
     <section id="publications">
       <h2>Publications</h2>
       <div class="pub-list">
+
+        <!-- TODO: once CrossSwitch is on arXiv, turn the title into a link and add PDF / arXiv (and Code) links -->
+        <article class="pub">
+          <img class="pub-img" src="Data/crossswitch_teaser.png" alt="CrossSwitch Figure 1: two input videos, the target view, and close-ups of the acting cube from ground truth, ordinary training and noisy-input swap">
+          <div class="pub-info">
+            <span class="pub-title">CrossSwitch: Can Video Generators Combine Evidence Split Across Videos?</span>
+            <p class="pub-authors"><b>S. Ghazanfari</b>, F. Khorrami, P. Krishnamurthy, S. Garg</p>
+            <p class="pub-venue"><i>Preprint, 2026</i></p>
+            <p class="pub-desc">A controlled testbed for studying whether video generators can combine evidence split across two input videos. Diffusion and flow-matching models copy answers planted in their noisy input, and removing that answer (noisy-input swap) together with Min-SNR speeds up learning: 80.3% vs. 58.9% paired accuracy.</p>
+          </div>
+        </article>
 
         <article class="pub">
           <img class="pub-img" src="Data/syncr_v2.png" alt="SYNCR teaser: paired video frames and segmentation maps">

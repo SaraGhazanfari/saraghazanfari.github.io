@@ -225,35 +225,34 @@ h2 {
   min-width: 0;
 }
 
-.news-more {
-  margin-top: 14px;
+/* Scrollable news box: about five items visible, the sixth peeks out */
+.news-scroll {
+  max-height: 214px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 14px 16px 14px 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  scrollbar-width: thin;
+  scrollbar-color: var(--separator) transparent;
 }
 
-.news-more summary {
-  display: inline-block;
-  cursor: pointer;
-  font-size: 16px;
-  font-weight: 600;
-  color: var(--accent);
-  list-style: none;
+.news-scroll:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
 }
 
-.news-more summary::-webkit-details-marker {
-  display: none;
+.news-scroll::-webkit-scrollbar {
+  width: 8px;
 }
 
-.news-more summary:hover {
-  color: var(--accent-hover);
-  text-decoration: underline;
+.news-scroll::-webkit-scrollbar-thumb {
+  background: var(--separator);
+  border-radius: 4px;
 }
 
-.news-more[open] summary .when-closed,
-.news-more:not([open]) summary .when-open {
-  display: none;
-}
-
-.news-more .news-list {
-  margin-top: 12px;
+.news-scroll::-webkit-scrollbar-track {
+  background: transparent;
 }
 
 /* Publications */
@@ -348,6 +347,10 @@ footer {
 
   .name {
     font-size: 34px;
+  }
+
+  .news-scroll {
+    max-height: 330px;
   }
 
   .profile {
